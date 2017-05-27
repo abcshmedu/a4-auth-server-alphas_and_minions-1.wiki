@@ -4,6 +4,6 @@ Welcome to the a4-auth-server-alphas_and_minions-1 wiki!
 
 https://docs.oracle.com/javase/tutorial/networking/urls/readingWriting.html
 
-** use the following command to start jetty on a differen port on your local system:**
+**use the following command to start jetty on a differen port on your local system:**
 
 ```mvn -Djetty.http.port=9999 jetty:run```
